@@ -1,18 +1,15 @@
 package Day3;
 
-import java.net.SocketTimeoutException;
-import java.sql.SQLOutput;
-
 public class day3CheckIN{
     public static void main(String[] args){
 
-        // ❎ variable = A reusable container for a value.
-        //                A variable behaves as if it was the value it contains.
+        // variable = A reusable container for a value.
+        //            A variable behaves as if it was the value it contains.
 
-        // 🟥 Primitive = simple value stored directly in memory (stack)
-        // 🟦 Reference = memory address (stack) that points to the (heap)
+        // * Primitive = simple value stored directly in memory (stack)
+        // *  Reference = memory address (stack) that points to the (heap)
 
-        // 🟥 Primitive vs 🟦 Reference
+        // * Primitive vs * Reference
         //    ---------       ---------
         //    int               string
         //    double            array
