@@ -6,7 +6,7 @@ public class Day4 {
 
         Scanner scanner  = new Scanner(System.in);
 
-        System.out.println("Enter your name: ");
+        System.out.print("Enter your name: ");
         String name = scanner.nextLine();
 
         /*
@@ -18,12 +18,11 @@ public class Day4 {
        System.out.print("Enter your age: ");
         int age = scanner.nextInt();
 
-        System.out.println("What is your gpa: ");
+        System.out.print("What is your gpa: ");
         double gpa = scanner.nextDouble();
 
-        System.out.println("Are you a student? (true/false): ");
+        System.out.print("Are you a student? (true/false): ");
         boolean isstudent = scanner.nextBoolean();
-
 
 
         System.out.println("Hello! " + name);
@@ -31,16 +30,30 @@ public class Day4 {
         System.out.println("Your gpa is: + gpa");
 
         if(isstudent){
-            System.out.println("You are not enrolled");
+            System.out.println("You are enrolled");
         }
         else{
             System.out.println("You are Not enrolled");
         }
 
         scanner.close();
-
-
     }
-
-
 }
+
+        /*
+                   COMMON ISSUES (nextline method)
+
+         Scanner scanner = new scanner(System.in);
+         int age = scanner.nextInt();
+
+         System.out.println("Enter your age: ");
+         int age = scanner.nextline();
+         scanner.nextline();
+
+         System.out.print("Enter your favorite color: ");
+         String color = scanner.nextline();
+
+         System.out.println("You are " + age + " years old");
+         System.out.println(" you like the color " + color);
+
+        */
