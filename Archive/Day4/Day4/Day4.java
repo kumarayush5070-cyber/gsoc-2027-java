@@ -1,4 +1,4 @@
-package Day4;
+package Day;
 import java.util.Scanner;
 
 public class Day4 {

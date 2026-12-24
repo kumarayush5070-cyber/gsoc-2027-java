@@ -1,8 +1,8 @@
-package Day4;
+package Day;
 
 import java.util.Scanner;
 
-public class day4 {
+public class day {
     public static void main(String[] args) {
 
         // Calculate area of a rectangle
